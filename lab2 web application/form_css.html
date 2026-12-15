@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tech Workshop Hub</title>
+  <link rel="stylesheet" href="form_css.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Tech Workshop Hub</h1>
+
+    <h2>Topics Covered</h2>
+    <ul>
+      <li>HTML Structure</li>
+      <li>Forms and Tables</li>
+      <li>Web Multimedia</li>
+    </ul>
+
+    <h2>Registration Steps</h2>
+    <ol>
+      <li>Review the schedule below</li>
+      <li>Fill out the registration form</li>
+      <li>Submit your seat request</li>
+    </ol>
+
+    <h2>Workshop Schedule</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Session</th>
+          <th>Topic</th>
+          <th>Time</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>HTML Fundamentals</td>
+          <td>10:00 AM</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Styling with CSS</td>
+          <td>11:30 AM</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Media Preview</h2>
+    <div class="media-group">
+      <img src="https://via.placeholder.com/300x150" alt="Workshop Banner">
+      <br>
+      <video controls>
+        <source src="preview.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <h2>Register Now</h2>
+    <form action="#" method="post">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="track">Track</label>
+      <select id="track" name="track">
+        <option value="frontend">Frontend</option>
+        <option value="backend">Backend</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>
